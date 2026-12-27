@@ -1,7 +1,6 @@
-![Taras Shevchenko — AI Infrastructure and Distributed Systems](./header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fipsyatina/TarasShevchenko/main/profile-dark.svg?v=wide-calendar">
+  <img alt="Taras Shevchenko — Python and AI development, Software Engineering student, open to work" src="https://raw.githubusercontent.com/fipsyatina/TarasShevchenko/main/profile-light.svg?v=wide-calendar" width="1200">
+</picture>
 
-I study **Software Engineering at ATA Wrocław** and work with **Python** and **C++**. I’m interested in how distributed services handle model updates, share data and recover from failures.
-
-I’m open to software engineering internships in Wrocław or remotely within Poland.
-
-[LinkedIn](https://www.linkedin.com/in/taras-shevchenko-dev/) · [Email](mailto:fipstaras@gmail.com)
+<p align="center"><a href="mailto:fipstaras@gmail.com">Email</a> · Discord: <code>fipss</code> · <a href="https://www.linkedin.com/in/taras-shevchenko-a62643279/">LinkedIn</a></p>
