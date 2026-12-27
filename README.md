@@ -6,7 +6,3 @@
 <p align="center"><a href="mailto:fipstaras@gmail.com">Email</a> · Discord: <code>fipss</code> · <a href="https://www.linkedin.com/in/taras-shevchenko-dev/">LinkedIn</a></p>
 
 I'm **Taras Shevchenko**, a Software Engineering student at **ATA Wrocław** in Poland. I work with Python and C++ and I'm interested in AI infrastructure and distributed systems.
-
-## Featured project
-
-**[Ribterra Engine](https://github.com/fipsyatina/ribterra-engine)** is an experimental C++20 engine for a settlement game. Its [simulation and server](https://github.com/fipsyatina/ribterra-engine/blob/main/docs/ARCHITECTURE.md) process commands at fixed time steps and keep game logic separate from rendering.
